@@ -1,0 +1,13 @@
+.todo{
+    width:100%;
+    color: black;
+}   
+.todo-form{
+    background-color:rgb(3, 3, 46);
+    width: 50%;
+    align-items: center;
+    justify-self: center;
+    margin-top: auto;
+}
+
+
